@@ -1,0 +1,6 @@
+numpy
+pywin32
+opencv-python
+mss
+bettercam
+screeninfo
